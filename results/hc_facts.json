@@ -1,0 +1,16 @@
+{
+ "n_app": 307511,
+ "n_app_cols": 122,
+ "default_rate": 0.08072881945686496,
+ "n_default": 24825,
+ "days_employed_365243": 55374,
+ "n_bureau": 1716428,
+ "n_bureau_balance": 27299925,
+ "n_prev": 1670214,
+ "n_instalments": 13605401,
+ "n_pos": 10001358,
+ "n_card": 3840312,
+ "share_no_bureau": 0.14314935075493235,
+ "share_no_prev": 0.05350702901684818,
+ "n_features_built": 54
+}

@@ -1,0 +1,102 @@
+{
+ "status": {
+  "label": "Checking account status",
+  "role": "slow",
+  "kind": "ordinal"
+ },
+ "duration": {
+  "label": "Loan duration (months)",
+  "role": "action",
+  "kind": "num"
+ },
+ "credit_history": {
+  "label": "Credit history",
+  "role": "fixed",
+  "kind": "ordinal"
+ },
+ "purpose": {
+  "label": "Loan purpose",
+  "role": "fixed",
+  "kind": "nominal"
+ },
+ "amount": {
+  "label": "Loan amount (DM)",
+  "role": "action",
+  "kind": "num"
+ },
+ "savings": {
+  "label": "Savings",
+  "role": "slow",
+  "kind": "ordinal"
+ },
+ "employment_duration": {
+  "label": "Time in current job",
+  "role": "slow",
+  "kind": "ordinal"
+ },
+ "installment_rate": {
+  "label": "Instalment as share of disposable income",
+  "role": "fixed",
+  "kind": "ordinal"
+ },
+ "personal_status_sex": {
+  "label": "Sex and marital status",
+  "role": "protected",
+  "kind": "nominal"
+ },
+ "other_debtors": {
+  "label": "Co-applicant or guarantor",
+  "role": "action",
+  "kind": "ordinal"
+ },
+ "present_residence": {
+  "label": "Years at current address",
+  "role": "fixed",
+  "kind": "ordinal"
+ },
+ "property": {
+  "label": "Most valuable property",
+  "role": "slow",
+  "kind": "ordinal"
+ },
+ "age": {
+  "label": "Age (years)",
+  "role": "fixed",
+  "kind": "num"
+ },
+ "other_installment_plans": {
+  "label": "Other instalment plans",
+  "role": "slow",
+  "kind": "ordinal"
+ },
+ "housing": {
+  "label": "Housing",
+  "role": "slow",
+  "kind": "ordinal"
+ },
+ "number_credits": {
+  "label": "Number of credits at this bank",
+  "role": "fixed",
+  "kind": "ordinal"
+ },
+ "job": {
+  "label": "Job type",
+  "role": "slow",
+  "kind": "ordinal"
+ },
+ "people_liable": {
+  "label": "Number of dependants",
+  "role": "fixed",
+  "kind": "ordinal"
+ },
+ "telephone": {
+  "label": "Telephone registered",
+  "role": "slow",
+  "kind": "ordinal"
+ },
+ "foreign_worker": {
+  "label": "Foreign worker",
+  "role": "protected",
+  "kind": "nominal"
+ }
+}

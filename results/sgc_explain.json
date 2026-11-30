@@ -1,0 +1,313 @@
+{
+ "LR": {
+  "share_rejected": 0.621,
+  "coverage4_mean": 0.7718903422355652,
+  "n_adverse_mean": 10.276167471819646,
+  "any_changeable": 0.9985507246376811,
+  "none_changeable": 0.0014492753623188406,
+  "reason_freq": {
+   "status": 0.7452495974235105,
+   "savings": 0.5821256038647343,
+   "credit_history": 0.4811594202898551,
+   "installment_rate": 0.39114331723027373,
+   "purpose": 0.38808373590982287,
+   "duration": 0.2962962962962963,
+   "property": 0.18840579710144928,
+   "amount": 0.18405797101449275,
+   "other_installment_plans": 0.17777777777777778,
+   "employment_duration": 0.1706924315619968,
+   "housing": 0.14138486312399356,
+   "telephone": 0.0896940418679549
+  },
+  "retrain_reasons_jaccard": 0.7907320184210573,
+  "retrain_top1_same": 0.8188337064157529,
+  "retrain_identical_set": 0.4998292673673028,
+  "decision_unstable_share": 0.2661971830985915,
+  "recourse_duration_feasible": 0.1966183574879227,
+  "recourse_duration_median_cut": 0.3888888888888889,
+  "recourse_amount_feasible": 0.10789049919484701,
+  "recourse_amount_within_50": 0.06215780998389694,
+  "recourse_amount_median_cut": 0.45999999999999996,
+  "recourse_guarantor": 0.2400966183574879,
+  "duration_nonmonotone": 0.0,
+  "amount_nonmonotone": 0.0,
+  "n_age62": 380,
+  "age62_negative_share": 0.0,
+  "age_rule_violation": 0.0
+ },
+ "EBM": {
+  "share_rejected": 0.677,
+  "coverage4_mean": 0.7945808062281718,
+  "n_adverse_mean": 10.262038404726736,
+  "any_changeable": 0.9998522895125553,
+  "none_changeable": 0.00014771048744460856,
+  "reason_freq": {
+   "status": 0.7567208271787297,
+   "savings": 0.6113737075332348,
+   "duration": 0.46986706056129984,
+   "credit_history": 0.2930576070901034,
+   "amount": 0.26292466765140327,
+   "purpose": 0.2552437223042836,
+   "installment_rate": 0.2416543574593796,
+   "employment_duration": 0.22880354505169867,
+   "age": 0.19734121122599704,
+   "property": 0.1880354505169867,
+   "other_installment_plans": 0.18522895125553915,
+   "housing": 0.18064992614475628
+  },
+  "retrain_reasons_jaccard": 0.7473854860285744,
+  "retrain_top1_same": 0.8113621331848088,
+  "retrain_identical_set": 0.4122950534340516,
+  "decision_unstable_share": 0.2692307692307692,
+  "recourse_duration_feasible": 0.3082717872968981,
+  "recourse_duration_median_cut": 0.4583333333333333,
+  "recourse_amount_feasible": 0.26661742983751846,
+  "recourse_amount_within_50": 0.08493353028064993,
+  "recourse_amount_median_cut": 0.64,
+  "recourse_guarantor": 0.2138847858197932,
+  "duration_nonmonotone": 0.16602658788774002,
+  "amount_nonmonotone": 0.9508124076809453,
+  "n_age62": 380,
+  "age62_negative_share": 0.060526315789473685,
+  "age_rule_violation": 0.22631578947368422
+ },
+ "XGBM": {
+  "share_rejected": 0.5573,
+  "coverage4_mean": 0.7695239186286926,
+  "n_adverse_mean": 9.894670733895568,
+  "any_changeable": 0.9996411268616544,
+  "none_changeable": 0.00035887313834559486,
+  "reason_freq": {
+   "status": 0.7751659788264849,
+   "savings": 0.4783778934146779,
+   "duration": 0.4780190202763323,
+   "amount": 0.3585142652072492,
+   "purpose": 0.3127579400681859,
+   "age": 0.30970751839224836,
+   "credit_history": 0.23111430109456307,
+   "employment_duration": 0.21335008074645612,
+   "property": 0.1670554458998744,
+   "installment_rate": 0.16472277050062803,
+   "housing": 0.1385250314013996,
+   "present_residence": 0.12273461331419343
+  },
+  "retrain_reasons_jaccard": 0.7194132040456143,
+  "retrain_top1_same": 0.7355698290078986,
+  "retrain_identical_set": 0.3614269594653242,
+  "decision_unstable_share": 0.35469448584202684,
+  "recourse_duration_feasible": 0.43674860936658894,
+  "recourse_duration_median_cut": 0.4166666666666667,
+  "recourse_amount_feasible": 0.17046474071415754,
+  "recourse_amount_within_50": 0.14211376278485555,
+  "recourse_amount_median_cut": 0.21999999999999997,
+  "recourse_guarantor": 0.2147855732998385,
+  "duration_nonmonotone": 0.0,
+  "amount_nonmonotone": 0.9260721335008074,
+  "n_age62": 380,
+  "age62_negative_share": 0.0,
+  "age_rule_violation": 0.0
+ },
+ "XGB": {
+  "share_rejected": 0.5636,
+  "coverage4_mean": 0.7682669758796692,
+  "n_adverse_mean": 9.95777146912704,
+  "any_changeable": 0.9987579843860894,
+  "none_changeable": 0.001242015613910575,
+  "reason_freq": {
+   "status": 0.768097941802697,
+   "duration": 0.46132008516678497,
+   "savings": 0.4410929737402413,
+   "amount": 0.35681334279630944,
+   "purpose": 0.3145848119233499,
+   "age": 0.2707594038325053,
+   "employment_duration": 0.23970901348474094,
+   "credit_history": 0.22995031937544358,
+   "installment_rate": 0.20298083747338538,
+   "property": 0.17636621717530163,
+   "housing": 0.14513839602555004,
+   "present_residence": 0.13520227111426544
+  },
+  "retrain_reasons_jaccard": 0.6895745802088651,
+  "retrain_top1_same": 0.7207509796322611,
+  "retrain_identical_set": 0.31227662231408515,
+  "decision_unstable_share": 0.37790697674418605,
+  "recourse_duration_feasible": 0.40809084457061745,
+  "recourse_duration_median_cut": 0.4166666666666667,
+  "recourse_amount_feasible": 0.15720369056068134,
+  "recourse_amount_within_50": 0.13058907026259758,
+  "recourse_amount_median_cut": 0.21999999999999997,
+  "recourse_guarantor": 0.19570617459190914,
+  "duration_nonmonotone": 0.8912349183818311,
+  "amount_nonmonotone": 0.9210432931156849,
+  "n_age62": 380,
+  "age62_negative_share": 0.24736842105263157,
+  "age_rule_violation": 0.8473684210526315
+ },
+ "pairs": {
+  "LR-EBM": {
+   "reasons_jaccard": 0.6916334854812081,
+   "top1_same": 0.7175390890550646,
+   "decision_jaccard": 0.829304147365453
+  },
+  "LR-XGBM": {
+   "reasons_jaccard": 0.5846996064387369,
+   "top1_same": 0.6680376028202115,
+   "decision_jaccard": 0.7647386241882224
+  },
+  "LR-XGB": {
+   "reasons_jaccard": 0.5908572915795246,
+   "top1_same": 0.6724575444075737,
+   "decision_jaccard": 0.7620307263883496
+  },
+  "EBM-XGBM": {
+   "reasons_jaccard": 0.6937026239067056,
+   "top1_same": 0.6517625231910946,
+   "decision_jaccard": 0.7754058393450209
+  },
+  "EBM-XGB": {
+   "reasons_jaccard": 0.6863888962279936,
+   "top1_same": 0.6746809691141114,
+   "decision_jaccard": 0.7727010463150601
+  },
+  "XGBM-XGB": {
+   "reasons_jaccard": 0.8425086240620222,
+   "top1_same": 0.8687453323375653,
+   "decision_jaccard": 0.9151761718189446
+  }
+ },
+ "example": {
+  "row": 251,
+  "actual_bad": 0,
+  "duration": 18,
+  "amount": 6204.0,
+  "age": 44,
+  "pd": 0.4091355800628662,
+  "cutoff": 0.16666666666666666,
+  "duration_cut_months": 11,
+  "pd_after": 0.16071254014968872,
+  "LR": {
+   "pd": 0.2147364467382431,
+   "rejected": true,
+   "reasons": [
+    [
+     "status",
+     "Checking account status",
+     0.2983105778694153,
+     2
+    ],
+    [
+     "savings",
+     "Savings",
+     0.2849923372268677,
+     1
+    ],
+    [
+     "amount",
+     "Loan amount",
+     0.2396276295185089,
+     6204
+    ],
+    [
+     "people_liable",
+     "Number of dependants",
+     0.16259576380252838,
+     1
+    ]
+   ],
+   "pd_with_guarantor": 0.1879415214061737
+  },
+  "EBM": {
+   "pd": 0.36063299010468963,
+   "rejected": true,
+   "reasons": [
+    [
+     "status",
+     "Checking account status",
+     0.4442752705548253,
+     2
+    ],
+    [
+     "savings",
+     "Savings",
+     0.24680283890844085,
+     1
+    ],
+    [
+     "amount",
+     "Loan amount",
+     0.21829126757524633,
+     6204
+    ],
+    [
+     "people_liable",
+     "Number of dependants",
+     0.09446688062585058,
+     1
+    ]
+   ],
+   "pd_with_guarantor": 0.3081565831591086
+  },
+  "XGBM": {
+   "pd": 0.17504820227622986,
+   "rejected": true,
+   "reasons": [
+    [
+     "status",
+     "Checking account status",
+     0.3406234681606293,
+     2
+    ],
+    [
+     "savings",
+     "Savings",
+     0.3017553985118866,
+     1
+    ],
+    [
+     "people_liable",
+     "Number of dependants",
+     0.1997552067041397,
+     1
+    ],
+    [
+     "other_debtors",
+     "Co-applicant or guarantor",
+     0.015033545903861523,
+     1
+    ]
+   ],
+   "pd_with_guarantor": 0.13351930677890778
+  },
+  "XGB": {
+   "pd": 0.4091355800628662,
+   "rejected": true,
+   "reasons": [
+    [
+     "status",
+     "Checking account status",
+     0.3604486882686615,
+     2
+    ],
+    [
+     "age",
+     "Age",
+     0.3429199159145355,
+     44
+    ],
+    [
+     "savings",
+     "Savings",
+     0.3187474310398102,
+     1
+    ],
+    [
+     "people_liable",
+     "Number of dependants",
+     0.21449966728687286,
+     1
+    ]
+   ],
+   "pd_with_guarantor": 0.32016322016716003
+  }
+ }
+}

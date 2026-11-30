@@ -1,0 +1,87 @@
+{
+ "cv": {
+  "auc": 0.7781345926916587,
+  "brier": 0.06664125621318817,
+  "bad_rate_85": 0.050594261716886815,
+  "defaulted_exposure_per10k_85": 254663191.8703192,
+  "fit_seconds": 63.5754433631897,
+  "auc_sd": 0.0025494427377659185,
+  "brier_sd": 0.00017424360975395515,
+  "bad_rate_85_sd": 0.0005967698995902521,
+  "defaulted_exposure_per10k_85_sd": 2603522.9426715476,
+  "fit_seconds_sd": 8.282455016093342
+ },
+ "diff_auc_vs_XGB": {
+  "mean": -0.0026893486782717303,
+  "min": -0.0034628404705092652,
+  "max": -0.0012558076512771965,
+  "rel": -0.003444558382901979,
+  "n_pos": 0
+ },
+ "diff_defaulted_exposure_per10k_85_vs_XGB": {
+  "mean": 1280863.2960685552,
+  "min": -1642174.0402907133,
+  "max": 3766661.4093850553,
+  "rel": 0.005170877176729408,
+  "n_pos": 3
+ },
+ "diff_auc_vs_XGBM": {
+  "mean": -0.00026482951613040486,
+  "min": -0.0013247694328667459,
+  "max": 0.001096117764034843,
+  "rel": -0.0003361119745371508,
+  "n_pos": 2
+ },
+ "diff_defaulted_exposure_per10k_85_vs_XGBM": {
+  "mean": -1563703.1379718124,
+  "min": -4848042.290619969,
+  "max": 1285505.0242268145,
+  "rel": -0.005971811032717289,
+  "n_pos": 2
+ },
+ "reasons": {
+  "n_rejected": 9164,
+  "opaque_any": 0.8989524225229157,
+  "coverage4_mean": 0.5480511784553528,
+  "any_changeable": 0.7256656481885639
+ },
+ "age_rule_violation": 0.0,
+ "recourse": {
+  "income": {
+   "feasible_any": 0.1525,
+   "feasible_within_0.1": 0.0225,
+   "feasible_within_0.25": 0.048,
+   "feasible_within_0.5": 0.079,
+   "feasible_within_0.8": 0.1085,
+   "feasible_within_1.0": 0.117,
+   "feasible_within_2.0": 0.1525,
+   "nonmonotone_share": 0.0,
+   "relapse_share": 0.0,
+   "relapse_given_feasible": 0.0
+  },
+  "loan": {
+   "feasible_any": 0.5925,
+   "feasible_within_0.1": 0.1875,
+   "feasible_within_0.25": 0.311,
+   "feasible_within_0.5": 0.4495,
+   "feasible_within_0.8": 0.5925,
+   "feasible_within_1.0": 0.5925,
+   "feasible_within_2.0": 0.5925,
+   "nonmonotone_share": 0.0,
+   "relapse_share": 0.0,
+   "relapse_given_feasible": 0.0
+  },
+  "term": {
+   "feasible_any": 0.6815,
+   "feasible_within_0.1": 0.307,
+   "feasible_within_0.25": 0.461,
+   "feasible_within_0.5": 0.6815,
+   "feasible_within_0.8": 0.6815,
+   "feasible_within_1.0": 0.6815,
+   "feasible_within_2.0": 0.6815,
+   "nonmonotone_share": 0.986,
+   "relapse_share": 0.366,
+   "relapse_given_feasible": 0.5370506236243581
+  }
+ }
+}
