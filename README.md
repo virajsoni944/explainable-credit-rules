@@ -1,6 +1,6 @@
 # Explainable credit scoring under Indian, EU and US explanation rules
 
-Code and results for the paper *Explainable credit scoring under Indian, EU and US rules: testing SHAP reasons and counterfactuals against RBI directions, the EU Consumer Credit Directive and the AI Act* (Viraj Soni, 2026).
+Code and results for the paper *Explainable credit scoring under Indian, EU and US rules: testing SHAP reasons and counterfactuals against RBI directions, the Consumer Credit Directive and the AI Act* (Viraj Soni, 2026).
 
 The paper turns the duties to explain credit decisions in India (RBI Fair Practices Code, digital lending directions, FREE-AI report), the European Union (Consumer Credit Directive Art. 18, GDPR, AI Act) and the United States (ECOA / Regulation B) into nine measurable tests, and runs them on four model families and two data sets.
 
