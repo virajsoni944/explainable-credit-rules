@@ -60,7 +60,8 @@ for i, t in enumerate(tests):
 ax.text(50, 7.0, "plus accuracy, defaulted\nexposure and approval rates\nby gender and age", ha="center", va="center",
         fontsize=6.6, color=TEXT2, linespacing=1.35)
 box(71, 31, 28, 27, "Four model families", ["Logistic scorecard", "Explainable boosting machine", "Monotone XGBoost",
-                                            "XGBoost + TreeSHAP", "each with and without", "opaque external scores"], C)
+                                            "XGBoost + TreeSHAP", "each with and without", "opaque external scores",
+                                            "plus recourse-monotone", "XGBoost (Home Credit)"], C)
 box(71, 1, 28, 27, "Two data sets", ["Home Credit: 307,511", "applications, 7 tables", "South German Credit:",
                                      "1,000 loans (corrected)", "Cross-validated, fixed", "approval rule"], C)
 for y in (49.5, 29.5, 9.5):

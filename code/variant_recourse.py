@@ -3,6 +3,7 @@
 With these, every input moved by a smaller loan at the same term pushes risk in the same direction,
 so that recourse path is monotone by construction. Runs the same 5-fold CV as run_models.py and the
 fold-0 explanation and recourse tests, so results are directly comparable.
+Saves the fold-1 model for dice_xgbr.py.
 Usage: python variant_recourse.py <data dir> <results dir>
 """
 import json, os, sys, pickle, time, warnings
@@ -14,6 +15,14 @@ sys.path.insert(0, os.path.dirname(__file__))
 from m2lib import *
 
 DATA, RES = sys.argv[1], sys.argv[2]
+
+
+def ks(y, p):
+    o = np.argsort(p); y = y[o]
+    c1 = np.cumsum(y) / y.sum(); c0 = np.cumsum(1 - y) / (1 - y).sum()
+    return float(np.max(np.abs(c1 - c0)))
+
+
 SEED = 2026
 HC2 = dict(HC)
 for f in ("credit_amount", "annuity", "credit_to_goods"):
@@ -26,12 +35,13 @@ for k, (tr, te) in enumerate(skf.split(df, y)):
     m = Model("XGBM", HC2, HC_CAT, True, seed=SEED).fit(df.iloc[fit_i][HC_RAW], y[fit_i], df.iloc[val_i][HC_RAW], y[val_i])
     cut = float(np.quantile(m.predict_proba(df.iloc[val_i][HC_RAW]), 0.85))
     p = m.predict_proba(df.iloc[te][HC_RAW]); yt = y[te]; appr = p <= cut
-    rows.append(dict(fold=k, auc=roc_auc_score(yt, p), brier=brier_score_loss(yt, p), bad_rate_85=yt[appr].mean(),
+    rows.append(dict(fold=k, auc=roc_auc_score(yt, p), brier=brier_score_loss(yt, p), ks=ks(yt, p), bad_rate_85=yt[appr].mean(),
                      defaulted_exposure_per10k_85=df.credit_amount.values[te][appr & (yt == 1)].sum() / len(te) * 10000,
                      fit_seconds=m.fit_seconds))
     print("fold", k, rows[-1], flush=True)
     if k == 0:
         m0, cut0, te0 = m, cut, te
+        pickle.dump(m, open(f"{RES}/hc_fold0_XGBR_full.pkl", "wb"))
 F = pd.DataFrame(rows)
 F.to_csv(f"{RES}/hc_xgbr_fold_metrics.csv", index=False)
 base = pd.read_csv(f"{RES}/hc_fold_metrics.csv")

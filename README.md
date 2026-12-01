@@ -58,9 +58,11 @@ code/      prep_sgc.py, prep_hc.py      build the modelling tables
            explain_hc.py, explain_sgc.py  the nine tests
            check_additivity.py          checks that contributions sum to each model's output
            variant_recourse.py          recourse-monotone XGBoost (XGBR)
+           dice_xgbr.py                 DiCE and the worked example for XGBR
+           fold_check.py                explanation tests repeated on the second fold
            aggregate.py                 accuracy, cost and fairness summaries
            figures.py                   figures 1-4
-results/   summary.json, hc_explain.json, sgc_explain.json, hc_xgbr.json, additivity.json, fold metrics
+results/   summary.json, hc_explain.json, sgc_explain.json, hc_xgbr.json, hc_fold2_check.json, additivity.json, fold metrics
 figures/   figures 1-4 as PNG
 ```
 

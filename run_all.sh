@@ -15,5 +15,7 @@ python code/explain_sgc.py data results
 python code/explain_hc.py data results             # about 40 minutes on two CPU cores
 python code/check_additivity.py data results       # SHAP sums vs model output
 python code/variant_recourse.py data results       # recourse-monotone XGBoost (XGBR)
+python code/dice_xgbr.py data results             # DiCE and worked example for XGBR
+python code/fold_check.py data results             # explanation tests on the second fold
 python code/aggregate.py data results
 python code/figures.py results figures

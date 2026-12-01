@@ -2,14 +2,16 @@
  "cv": {
   "auc": 0.7781345926916587,
   "brier": 0.06664125621318817,
+  "ks": 0.41933986055304323,
   "bad_rate_85": 0.050594261716886815,
   "defaulted_exposure_per10k_85": 254663191.8703192,
-  "fit_seconds": 63.5754433631897,
+  "fit_seconds": 63.361399221420285,
   "auc_sd": 0.0025494427377659185,
   "brier_sd": 0.00017424360975395515,
+  "ks_sd": 0.004482079036263045,
   "bad_rate_85_sd": 0.0005967698995902521,
   "defaulted_exposure_per10k_85_sd": 2603522.9426715476,
-  "fit_seconds_sd": 8.282455016093342
+  "fit_seconds_sd": 11.890509424350947
  },
  "diff_auc_vs_XGB": {
   "mean": -0.0026893486782717303,
@@ -83,5 +85,69 @@
    "relapse_share": 0.366,
    "relapse_given_feasible": 0.5370506236243581
   }
+ },
+ "dice": {
+  "n": 50,
+  "n_rejected_by_XGBR": 50,
+  "success": 0.72,
+  "mean_features_changed": 1.5740740740740742,
+  "median_income_change": 0.0,
+  "median_loan_change": -0.30069726882098935,
+  "median_annuity_change": -0.1831631771951927,
+  "seconds_per_applicant": 0.22936053276062013
+ },
+ "dice_meta": {
+  "cutoff": 0.14836227893829346,
+  "dsel_rejected_by_XGBR": 1.0
+ },
+ "example": {
+  "pd": 0.17790402472019196,
+  "cutoff": 0.14836227893829346,
+  "rejected": true,
+  "reasons": [
+   [
+    "card_mean_utilisation",
+    "Average credit card utilisation",
+    0.45086169242858887
+   ],
+   [
+    "ext_score_2",
+    "External score 2",
+    0.3210078775882721
+   ],
+   [
+    "credit_amount",
+    "Loan amount",
+    0.19942119717597961
+   ],
+   [
+    "annuity",
+    "Loan annuity",
+    0.15516825020313263
+   ]
+  ],
+  "income_change": null,
+  "loan_change": 0.18000000000000005,
+  "term_change": 0.06000000000000005,
+  "dice_cfs": [
+   {
+    "income": 325199.2,
+    "credit_amount": 503344.6,
+    "annuity": 45333.0,
+    "pd": 0.10646498948335648
+   },
+   {
+    "income": 247500.0,
+    "credit_amount": 352457.1,
+    "annuity": 45333.0,
+    "pd": 0.10240600258111954
+   },
+   {
+    "income": 641822.8,
+    "credit_amount": 1546020.0,
+    "annuity": 40723.0,
+    "pd": 0.09154760837554932
+   }
+  ]
  }
 }
